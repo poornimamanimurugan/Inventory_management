@@ -1,4 +1,12 @@
 # Inventory Management System
+## Project Demo
+Watch the demo to see the Inventory Management System
+built using Python, SQLite and Streamlit.
+
+
+https://github.com/user-attachments/assets/d72e642b-26c4-4204-9a54-3d208bac00d7
+
+
 
 A beginner-friendly inventory management application built with Python 3 and SQLite, with both a command-line interface (CLI) and a Streamlit browser dashboard.
 
